@@ -1,0 +1,188 @@
+body {
+    background-color: #324d7a;
+    height: 100vh;
+}
+
+header {
+    width: 100%;
+    height: auto;
+    position: sticky;
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    background-color: #324d7a;
+}
+
+header ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #1e1d18;
+}
+
+header li {
+    float: left;
+}
+
+header li a {
+    display: block;
+    text-align: center;
+    padding: 14px 16px;
+    color: #f2f9fd;
+    font-size: x-large;
+}
+
+header li a:hover {
+    background-color: #3c3b39;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropbtn {
+    color: #f2f9fd;
+    text-align: center;
+    padding: 14px 16px;
+    background-color: #1e1d18;
+    border: none;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #1e1d18;
+    min-width: 160px;
+    z-index: 10;
+}
+
+.dropdown-content a {
+    color: #f2f9fd;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #3c3b39;
+}
+
+.subdropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #3c3b39;
+    left: 160px;
+    top: 0;
+    min-width: 160px;
+}
+
+.subdropdown-content a {
+    background-color: #3c3b39;
+}
+
+.dropdown.open .dropdown-content {
+    display: block;
+}
+
+.dropdown.open .subdropdown-content {
+    display: block;
+}
+
+.midsection {
+    background-image: url('../media/images/background_image.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    z-index: -1;
+}
+
+.info_top {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.image_blank_space {
+    height: 600px;
+    flex: 1;
+}
+
+.name {
+    height: 600px;
+    margin-left: 20px;
+    flex: 1;
+    font-size: xx-large;
+}
+
+.weiWuxian {
+    height: 900px;
+    grid-column: 1;
+    margin: 50px;
+    background-color: rgba(203, 86, 61, 0.2);
+    color: #f2f9fd;
+}
+
+.lanWangji {
+    height: 900px;
+    grid-column: 2;
+    margin: 50px;
+    background-color: rgba(212, 246, 255, 0.2);
+}
+
+.jiangCheng {
+    height: 900px;
+    grid-column: span 2;
+    margin: 80px;
+    background-color: rgba(66, 39, 91, 0.5);
+    color: #f2f9fd;
+}
+
+.lanXichen {
+    height: 900px;
+    grid-column: span 2;
+    margin: 80px;
+    background-color: rgba(212, 246, 255, 0.5);
+}
+
+.xueYang {
+    height: 900px;
+    grid-column: span 2;
+    margin: 80px;
+    background-color: rgba(0,0,0,0.5);
+    color: #f2f9fd;
+}
+
+.wenNing {
+    height: 900px;
+    grid-column: span 2;
+    margin: 80px;
+    background-color: rgba(203, 86, 61, 0.5);
+    color: #f2f9fd;
+}
+
+.image_blank_space img {
+    margin: 20px;
+}
+
+.name table {
+    border-collapse: collapse;
+    margin: 25px 0;
+}
+
+.name table thead tr{
+    font-weight: bold;
+    text-align: left;
+}
+
+.name table th,
+.name table td {
+    padding: 22px 60px;
+}
+
+.name table tr {
+    border-bottom: #f2f2f2 solid 1px;
+}
